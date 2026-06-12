@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div id="loader">
+        <div class="loader_content">
+            <img src="./images/logo_netflix.png" alt="Netflix">
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="principal_navigation">
+            <img src="./images/logo_netflix.png" alt="Netflix" class="logo">
+
+            <nav>
+                <ul>
+                    <li>Accueil</li>
+                    <li>Séries</li>
+                    <li>Films</li>
+                    <li>Jeux</li>
+                    <li>Nouveautés les plus regardées</li>
+                    <li>Ma liste</li>
+                    <li>Explorer par langue</li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="seconde_navigation">
+            <div class="principal_navigation_mobile"></div>
+            <div class="nav-icon">
+                <img src="./images/loupe-removebg-preview.png" alt="nav" class="badge">
+                <span class="caret"></span>
+            </div>
+            <span class="nav-text">Jeunesse</span>
+
+
+            <div class="dropdown-trigger">
+                <div class="notification">
+                    <img src="./images/cloche_seule-removebg-preview.png" alt="bell" class="badge">
+                    <span class="notif-count">2</span>
+                </div>
+
+                <div class="dropdown-menu notif-menu">
+                    <ul class="profil-list">
+                        <li>
+                            <img src="./images/wallace-et-gromit-la-palme-de-la-vengeance-netflix.png" alt="notif"
+                                class="menu-avatar">
+                            <div class="notif-content">
+                                <p><strong>Disponible le 10 avril</strong></p>
+                                <p>Découvrez un aperçu dès aujourd'hui</p>
+                            </div>
+                        </li>
+                        <hr class="menu-divider">
+                        <li>
+                            <img src="./images/lapin garou affiche.png" alt="notif" class="menu-avatar">
+                            <div class="notif-content">
+                                <p><strong>Nouveauté</strong></p>
+                                <p>Le Mystère du Lapin-Garou</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="dropdown-trigger">
+                <img src="./images/wallace-et-gromit-le-mystere-du-lapin-garou-photo-1018472.png" alt="profil"
+                    class="profil-avatar">
+                <span class="caret"></span>
+
+                <div class="dropdown-menu">
+                    <ul class="profil-list">
+                        <li>
+                            <img src="./images/wallace avatar.jpg" alt="Wallace" class="menu-avatar">
+                            <span>Wallace</span>
+                        </li>
+                        <li>
+                            <img src="./images/gromit avatar.jpeg" alt="Gromit" class="menu-avatar">
+                            <span>Gromit</span>
+                        </li>
+                        <li>
+                            <img src="./images/norbot avatar.jpg" alt="Norbot" class="menu-avatar">
+                            <span>Norbot</span>
+                        </li>
+                    </ul>
+                    <hr class="menu-divider">
+
+                    <ul class="actions-list">
+                        <li>✏️ Gérer les profils</li>
+                        <li>👤 Compte</li>
+                        <li>❓ Centre d'aide</li>
+                    </ul>
+
+                    <hr class="menu-divider">
+                    <hr>
+                    <a href="login.html" class="logout">Se déconnecter</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <video id="wallace_video"
+        src="./video/Cracking Toast, Gromit! 🍞 Film Clip 🐧 Wallace & Gromit Vengeance Most Fowl.mp4" autoplay loop
+        muted playsinline></video>
+
+    <main>
+        <div class="wallace-gromit">
+            <img src="./images/Wallace_et_Gromit_Logo.svg" alt="wallace-et-gromit">
+        </div>
+        <div class="container">
+            <p class="description">
+                "Wallace et son fidèle chien Gromit ont créé une entreprise appelée Anti-Pesto, spécialisée dans la
+                protection des jardins contre les nuisibles,
+                notamment les lapins. Tout semble bien se passer jusqu’à l’approche du grand concours de légumes du
+                village. Mais une mystérieuse créature géante, mi-lapin mi-monstre, commence à ravager les potagers la
+                nuit. Les habitants sont terrorisés, et un chasseur veut éliminer la bête.
+                Gromit mène l’enquête et découvre que Wallace est accidentellement lié à cette créature à cause d’une de
+                ses inventions qui a mal tourné…"
+            </p>
+
+            <div class="play_more">
+                <button id="play">
+                    <img src="./images/flèche.png" alt=""> Lecture
+                </button>
+                <button id="more_info">
+                    <img src="./images/infos.png" alt=""> Plus d'infos
+                </button>
+            </div>
+        </div>
+
+        <div class="netflix-controls">
+            <div class="left_element">
+                <button id="btn-control" title="Activer/Couper le son">
+                    <img id="icon_sound" class="repeat" src="./images/sound-min-svgrepo-com.png" alt="Activer le son">
+                </button>
+            </div>
+            <div class="repeat">
+                <img src="./images/arrow-cw-svgrepo-com.png" alt="repeat">
+            </div>
+            <div class="diviseur"></div>
+            <div class="age-legal">+16</div>
+        </div>
+    </main>
+
+    <audio id="mon-audio" src="./musique/Wallace and Gromit.mp3"></audio>
+
+    <section class="movie-row">
+
+        <h2 class="row-title">Les plus gros succès sur Netflix</h2>
+        <div class="row-posters">
+            <img src="./images/affiche 1.jpg" alt="Film 1" class="poster">
+            <img src="./images/affiche 2.jpg" alt="Film 2" class="poster">
+            <img src="./images/affiche 3.jpg" alt="Film 3" class="poster">
+            <img src="./images/affiche 4.jpg" alt="Film 4" class="poster">
+            <img src="./images/affiche 5.jpg" alt="Film 5" class="poster">
+            <img src="./images/affiche 6.jpg" alt="Film 6" class="poster">
+            <img src="./images/affiche 7.jpg" alt="Film 7" class="poster">
+        </div>
+        <h3 class="row-title">Parce que vous avez regardé Wallace&Gromit "Le Mystère du Lapin-Garou"</h3>
+        <div class="row-posters">
+            <img src="./images/affiche 8.jpg" alt="Film 8" class="poster">
+            <img src="./images/affiche 9.png" alt="Film 9" class="poster">
+            <img src="./images/affiche 10.png" alt="Film 10" class="poster">
+            <img src="./images/affiche 11.jpg" alt="Film 11" class="poster">
+            <img src="./images/affiche 12.jpg" alt="Film 12" class="poster">
+            <img src="./images/affiche 13.jpg" alt="Film 13" class="poster">
+            <img src="./images/affiche 14.jpg" alt="Film 14" class="poster">
+        </div>
+    </section>
+    <script>
+        const audio = document.getElementById('mon-audio');
+        const btn = document.getElementById('btn-control');
+        const icone = document.getElementById('icon_sound');
+
+        //Chemin des images
+        const imagePlay = "./images/sound-max-svgrepo-com.png";
+        const imagePause = "./images/sound-min-svgrepo-com.png";
+
+        btn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.play();
+                icone.src = imagePlay;
+                icone.alt = "Couper le son"
+            } else {
+                audio.pause();
+                icone.src = imagePause;
+                icone.alt = "Activer le son"
+            }
+        })
+
+        const loader = document.getElementById('loader');
+        if (loader) {
+            loader.addEventListener('animationend', () => {
+                loader.style.display = 'none';
+            });
+        }
+
+    </script>
+</body>
+
+
+</html>
